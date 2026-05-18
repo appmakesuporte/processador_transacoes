@@ -1,0 +1,14 @@
+[
+  {"descricao": "Salário",              "valor":  3500.00, "categoria": "Receita",      "data": "2026-04-05"},
+  {"descricao": "Aluguel",              "valor":  -950.00, "categoria": "Moradia",      "data": "2026-04-06"},
+  {"descricao": "Supermercado",         "valor":  -420.50, "categoria": "Alimentação",  "data": "2026-04-08"},
+  {"descricao": "Conta de luz",         "valor":  -180.30, "categoria": "Moradia",      "data": "2026-04-10"},
+  {"descricao": "Freelance",            "valor":   600.00, "categoria": "Receita",      "data": "2026-04-12"},
+  {"descricao": "Restaurante",          "valor":   -75.90, "categoria": "Alimentação",  "data": "2026-04-13"},
+  {"descricao": "Combustível",          "valor":  -200.00, "categoria": "Transporte",   "data": "2026-04-15"},
+  {"descricao": "Curso online",         "valor":  -149.90, "categoria": "Educação",     "data": "2026-04-16"},
+  {"descricao": "Plano de internet",    "valor":   -99.90, "categoria": "Moradia",      "data": "2026-04-18"},
+  {"descricao": "Padaria",              "valor":   -32.40, "categoria": "Alimentação",  "data": "2026-04-20"},
+  {"descricao": "Uber",                 "valor":   -45.00, "categoria": "Transporte",   "data": "2026-04-22"},
+  {"descricao": "Venda item usado",     "valor":   150.00, "categoria": "Receita",      "data": "2026-04-25"}
+]
